@@ -1,0 +1,9 @@
+Data Types in Java specify the type of data that a variable can store. They help Java determine the size of memory to allocate and the kind of operations that can be performed on the data. Java is a strongly typed language, meaning every variable must be declared with a data type before it is used.
+
+Java data types are broadly classified into primitive and non-primitive data types. Primitive data types store simple values directly in memory. They include byte, short, int, long, float, double, char, and boolean. These data types differ in size, range, and the kind of values they can hold. Non-primitive data types, also known as reference data types, store references to objects. Examples include String, arrays, classes, interfaces, and objects. They are used to store complex data and provide additional functionalities through methods.**Comments in Java** are non-executable statements used to explain code and improve readability. They are ignored by the compiler and do not affect program execution. Comments are mainly used for documentation, understanding logic, and maintaining code.
+
+**Single-line comments** are used to comment only one line of code. They start with `//`. Anything written after `//` on the same line is treated as a comment. Single-line comments are commonly used to give brief explanations or to temporarily disable a line of code during debugging.
+
+**Multi-line comments** are used to comment multiple lines at once. They start with `/*` and end with `*/`. All the text written between these symbols is treated as a comment. Multi-line comments are useful for explaining complex logic, writing detailed descriptions, or commenting out blocks of code.
+
+In Java, comments help developers understand the purpose of code, make programs easier to read, and improve collaboration among team members.
